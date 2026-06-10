@@ -1,0 +1,6 @@
+{
+  "name": "NexGen IT",
+  "description": "High-end B2B Product Catalog and Enterprise Infrastructure Hardware Solutions in Algeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
